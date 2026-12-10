@@ -1,0 +1,18 @@
+modules:
+  jira:globalPage:
+    - key: handoff-lens-page
+      resource: main
+      render: native
+      title: Handoff Lens
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/60c35d7e-967c-4142-884b-a1aaea952d0a
+permissions:
+  scopes:
+    - read:jira-work
